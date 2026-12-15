@@ -56,7 +56,7 @@
     <div class="split">
       <div class="prose">
         <h2>Telling mechanisms apart</h2>
-        <p>A single voltammogram can be reproduced by more than one mechanism. CVSim is built to tell them apart: it computes series (scan rate, concentration, rate constant…) and sets them against the same series measured.</p>
+        <p>A single voltammogram can be reproduced by more than one mechanism. CVSim is built to tell them apart: it computes series (scan rate, concentration, rate constant…) and sets them against the same series measured, then fits its parameters.</p>
         <h3>In practice</h3>
         <ul class="plain">
           <li>mechanism typed as free text, units checked, equilibrium constants derived from thermodynamic cycles</li>
@@ -114,10 +114,15 @@
     <div class="prose">
       <h2>Analysing, and comparing with measurements</h2>
       <ul class="plain">
+        <li><strong>Fitting to measurements</strong>: <i>E</i>°, <i>k</i><sup>0</sup>, <i>α</i>, <i>D</i>, chemical constants, <i>R</i><sub>u</sub>, <i>C</i><sub>dl</sub> and the thickness of a stagnant or thin layer fitted together to several measured voltammograms, at different scan rates and concentrations; for a modified electrode, one <i>Γ</i><sub>0</sub> per file, each coating carrying its own amount; each value with its 95&nbsp;% confidence interval, and diagnostics: the linked parameters and the one best fixed, the bounds, a residual that is not noise; the fitted case, every parameter included, written into the main window and saved with the fit.</li>
         <li><strong>Series over any parameter</strong>, with their derived quantities: <i>I</i><sub>p</sub> against <i>v</i><sup>1/2</sup> or <i>v</i>, log <i>I</i><sub>p</sub> against log <i>v</i>, <i>E</i><sub>p</sub> and Δ<i>E</i><sub>p</sub>, Nicholson’s peak ratio, Nicholson’s ψ and <i>k</i><sup>0</sup>, convolution and deconvolution, Levich plateaux and the Koutecký-Levich line.</li>
         <li><strong>Measurements overlaid</strong>: BioLogic EC-Lab, CH Instruments and Metrohm Autolab files, or plain columns of numbers. The same quantities are taken from measurements and simulations, and the gap between the two families is quantified.</li>
         <li><strong>A mechanism kept on screen</strong>: a frozen series stays as the reference while a constant or a step is changed.</li>
       </ul>
+      <figure class="fig" data-file="images/cvsim-fit.png">
+        <img src="../images/cvsim-fit.png" alt="The Fit window of CVSim after a fit" loading="lazy">
+        <figcaption>The Fit window, after fitting four voltammograms of an EC mechanism (A + e = B, B = C) recorded from 0.02 to 2 V/s: <i>C</i><sub>dl</sub>, <i>R</i><sub>u</sub>, the common <i>D</i>, <i>k</i><sup>0</sup>, <i>α</i>, <i>E</i>° and the constant <i>k</i><sub>f</sub> of B = C fitted together from distant start values, each with its 95&nbsp;% interval; <i>R</i><sub>u</sub> and <i>k</i><sup>0</sup> are named as parameters to watch, and the differences stay at the level of the noise of the files.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -197,7 +202,7 @@
     <p>Olivier Alévêque and Eric Levillain, <a href="https://moltech-anjou.univ-angers.fr/en/research/team-voltedge.html">VoltEdge team</a>, MOLTECH Anjou, UMR 6200 CNRS, University of Angers</p>
     <p><a href="mailto:echem-tools@univ-angers.fr">echem-tools@univ-angers.fr</a></p>
     <p class="note">This site is maintained by the authors. It is not an official site of the CNRS or of the University of Angers.</p>
-    <p class="note">Legal notice. Publishers: Olivier Alévêque and Eric Levillain (echem-tools@univ-angers.fr). Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
+    <p class="note">Legal notice. Publishers: Olivier Alévêque and Eric Levillain (echem-tools@univ-angers.fr). Host: Université d'Angers, 40 rue de Rennes, BP 73532, 49035 Angers Cedex 01, France.</p>
   </div>
 </footer>
 

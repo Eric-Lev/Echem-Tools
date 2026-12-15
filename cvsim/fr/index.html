@@ -56,7 +56,7 @@
     <div class="split">
       <div class="prose">
         <h2>Distinguer les mécanismes</h2>
-        <p>Un voltammogramme isolé peut être reproduit par plusieurs mécanismes. CVSim est construit pour en distinguer un&nbsp;: il calcule des séries (vitesse de balayage, concentration, constante de vitesse…) et les confronte aux mêmes séries mesurées.</p>
+        <p>Un voltammogramme isolé peut être reproduit par plusieurs mécanismes. CVSim est construit pour en distinguer un&nbsp;: il calcule des séries (vitesse de balayage, concentration, constante de vitesse…) et les confronte aux mêmes séries mesurées, puis en ajuste les paramètres.</p>
         <h3>En pratique</h3>
         <ul class="plain">
           <li>mécanisme saisi en texte libre, unités vérifiées, constantes d’équilibre déduites des cycles thermodynamiques</li>
@@ -114,10 +114,15 @@
     <div class="prose">
       <h2>Analyser et confronter aux mesures</h2>
       <ul class="plain">
+        <li><strong>Ajustement à des mesures</strong>&nbsp;: <i>E</i>°, <i>k</i><sup>0</sup>, <i>α</i>, <i>D</i>, constantes chimiques, <i>R</i><sub>u</sub>, <i>C</i><sub>dl</sub> et l’épaisseur d’une couche stagnante ou mince ajustés ensemble à plusieurs voltammogrammes mesurés, à différentes vitesses de balayage et concentrations&nbsp;; pour une électrode modifiée, un <i>Γ</i><sub>0</sub> par fichier, chaque dépôt ayant sa propre quantité&nbsp;; chaque valeur avec son intervalle de confiance à 95&nbsp;%, et des diagnostics&nbsp;: les paramètres liés et celui qu’il vaut mieux fixer, les butées, un résidu qui n’est pas du bruit&nbsp;; le cas ajusté, tous ses paramètres compris, écrit dans la fenêtre principale et enregistré avec l’ajustement.</li>
         <li><strong>Séries sur n’importe quel paramètre</strong>, avec leurs grandeurs dérivées&nbsp;: <i>I</i><sub>p</sub> contre <i>v</i><sup>1/2</sup> ou <i>v</i>, log <i>I</i><sub>p</sub> contre log <i>v</i>, <i>E</i><sub>p</sub> et Δ<i>E</i><sub>p</sub>, rapport des pics de Nicholson, ψ de Nicholson et <i>k</i><sup>0</sup>, convolution et déconvolution, plateaux de Levich et droite de Koutecký-Levich.</li>
         <li><strong>Mesures superposées</strong>&nbsp;: fichiers BioLogic EC-Lab, CH Instruments, Metrohm Autolab ou simples colonnes de nombres. Les mêmes grandeurs sont extraites des mesures et des simulations, et l’écart entre les deux familles est chiffré.</li>
         <li><strong>Un mécanisme gardé à l’écran</strong>&nbsp;: une série figée sert de référence pendant qu’on change une constante ou une étape.</li>
       </ul>
+      <figure class="fig" data-file="images/cvsim-fit.png">
+        <img src="../../images/cvsim-fit.png" alt="La fenêtre Fit de CVSim après un ajustement" loading="lazy">
+        <figcaption>La fenêtre Fit, après l’ajustement de quatre voltammogrammes d’un mécanisme EC (A + e = B, B = C) enregistrés de 0,02 à 2 V/s&nbsp;: <i>C</i><sub>dl</sub>, <i>R</i><sub>u</sub>, le <i>D</i> commun, <i>k</i><sup>0</sup>, <i>α</i>, <i>E</i>° et la constante <i>k</i><sub>f</sub> de B = C ajustés ensemble depuis des valeurs de départ éloignées, chacun avec son intervalle à 95&nbsp;%&nbsp;; <i>R</i><sub>u</sub> et <i>k</i><sup>0</sup> sont signalés comme paramètres à surveiller, et les écarts restent au niveau du bruit des fichiers.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -197,7 +202,7 @@
     <p>Olivier Alévêque et Eric Levillain, <a href="https://moltech-anjou.univ-angers.fr/fr/recherche/equipe-voltedge.html">équipe VoltEdge</a>, MOLTECH Anjou, UMR 6200 CNRS, Université d’Angers</p>
     <p><a href="mailto:echem-tools@univ-angers.fr">echem-tools@univ-angers.fr</a></p>
     <p class="note">Ce site est tenu par les auteurs. Ce n’est pas un site officiel du CNRS ni de l’Université d’Angers.</p>
-    <p class="note">Mentions légales. Éditeurs : Olivier Alévêque et Eric Levillain (echem-tools@univ-angers.fr). Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
+    <p class="note">Mentions légales. Éditeurs : Olivier Alévêque et Eric Levillain (echem-tools@univ-angers.fr). Hébergeur : Université d'Angers, 40 rue de Rennes, BP 73532, 49035 Angers Cedex 01, France.</p>
   </div>
 </footer>
 

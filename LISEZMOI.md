@@ -1,4 +1,4 @@
-# Site Echem-Tools — mise en ligne sur GitHub Pages
+# Site Echem-Tools — hébergé par l'Université d'Angers (echem-tools.univ-angers.fr)
 
 Un seul site pour les trois logiciels : une page d'accueil, puis une page par
 logiciel, chacune en anglais et en français.
@@ -12,12 +12,21 @@ logiciel, chacune en anglais et en français.
 
 ## Ce que le site contient de lui-même
 - Les deux polices (Source Sans 3, Source Serif 4, licence SIL OFL 1.1) sont servies par le site : aucune requête vers Google Fonts.
-- Aucun cookie, aucune mesure d'audience, rien chargé depuis un autre site.
+- Aucun cookie, aucune mesure d'audience, rie## Mise en ligne
+Le site est statique (HTML, CSS, un petit script) et tous ses liens sont
+relatifs : il fonctionne tel quel, sans base de données, sans langage serveur
+et sans configuration.
 
-## Mise en ligne
-1. Sur GitHub : **New repository**, nom `echem-tools`, **Public**, puis *Create repository*.
-2. *uploading an existing file* : glisser **le contenu** du dossier (pas le dossier lui-même), en gardant tous les sous-dossiers. *Commit changes*.
-3. **Settings > Pages** : *Source* = *Deploy from a branch*, branche `main`, dossier `/ (root)`, *Save*.
-4. Après une à deux minutes : `https://<votre-compte>.github.io/echem-tools/` ; CVSim à `.../echem-tools/cvsim/`, DataFit à `.../datafit/`, SECPlot à `.../secplot/` (français : ajouter `fr/`).
+1. Déposer **le contenu** de ce dossier (pas le dossier lui-même), avec tous
+   ses sous-dossiers, à la racine de `echem-tools.univ-angers.fr`.
+2. Vérifier les pages :
+   - accueil : `https://echem-tools.univ-angers.fr/` (français : `/fr/`)
+   - CVSim : `/cvsim/`, DataFit : `/datafit/`, SECPlot : `/secplot/` (français : ajouter `fr/`)
+3. Le serveur doit servir `index.html` comme page par défaut d'un dossier, et
+   les polices `.woff2` avec le type `font/woff2`.
 
-Mise à jour : déposer le fichier modifié au même endroit (*Add file > Upload files*), le site se met à jour seul.
+Mise à jour : remplacer le fichier modifié au même endroit ; rien d'autre à faire.
+
+Mentions légales : éditeurs Olivier Alévêque et Eric Levillain ; hébergeur
+Université d'Angers, 40 rue de Rennes, BP 73532, 49035 Angers Cedex 01, France
+(dans le pied de chaque page).
