@@ -30,3 +30,9 @@ Mise à jour : remplacer le fichier modifié au même endroit ; rien d'autre à 
 Mentions légales : éditeurs Olivier Alévêque et Eric Levillain ; hébergeur
 Université d'Angers, 40 rue de Rennes, BP 73532, 49035 Angers Cedex 01, France
 (dans le pied de chaque page).
+
+## Logos des tutelles
+Le pied de chaque page porte les logos du CNRS et de l'Université d'Angers
+(`images/logo-cnrs.png`, `images/logo-ua.png`), chacun lié au site de
+l'établissement. Leur usage relève des chartes graphiques des deux
+établissements : le faire valider par leurs services de communication.

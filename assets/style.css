@@ -281,6 +281,13 @@ footer {
 .footer-inner p { margin: 0; }
 .footer-inner a { color: var(--muted); }
 .footer-inner a:hover { color: var(--ink); }
+.footer-inner .tutelles {
+  flex-basis: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.footer-inner .tutelles img { display: block; height: 56px; width: auto; }
 
 /* ---------- Responsive ---------- */
 
