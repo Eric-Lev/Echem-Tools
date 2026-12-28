@@ -12,7 +12,9 @@ logiciel, chacune en anglais et en français.
 
 ## Ce que le site contient de lui-même
 - Les deux polices (Source Sans 3, Source Serif 4, licence SIL OFL 1.1) sont servies par le site : aucune requête vers Google Fonts.
-- Aucun cookie, aucune mesure d'audience, rie## Mise en ligne
+- Aucun cookie, aucune mesure d'audience, rien à demander au visiteur.
+
+## Mise en ligne
 Le site est statique (HTML, CSS, un petit script) et tous ses liens sont
 relatifs : il fonctionne tel quel, sans base de données, sans langage serveur
 et sans configuration.
